@@ -1,0 +1,8 @@
+{
+  "name": "nova-digital-store",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Digital products storefront with generic payment API bridge",
+  "scripts": {"start":"node server.js", "dev":"node server.js"},
+  "dependencies": {"dotenv":"^16.4.7","express":"^4.21.2"}
+}
